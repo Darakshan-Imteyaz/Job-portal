@@ -1,0 +1,35 @@
+.home-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.home-page h1 {
+  margin-bottom: 20px;
+}
+
+.home-job-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.home-message {
+  margin: 20px 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.home-error {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+@media (max-width: 600px) {
+  .home-page {
+    padding: 20px 15px;
+  }
+}

@@ -1,0 +1,114 @@
+.details-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.details-card {
+  padding: 25px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.details-card h3 {
+  margin: 20px 0 10px;
+  color: var(--heading);
+}
+
+.details-card > h3:first-child {
+  margin-top: 0;
+}
+
+.details-company {
+  margin-top: 5px;
+  color: var(--primary);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.details-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 15px;
+  color: var(--muted);
+}
+
+.details-date {
+  margin-top: 10px;
+  color: var(--light-text);
+  font-size: 13px;
+}
+
+.details-description {
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.apply-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.apply-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.apply-form input,
+.apply-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.apply-form button {
+  padding: 12px;
+  background-color: var(--success);
+  color: white;
+  border: none;
+  border-radius: var(--radius-small);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.apply-form button:hover {
+  background-color: var(--success-dark);
+}
+
+.details-success {
+  padding: 12px;
+  background-color: var(--success-light);
+  color: var(--success-text);
+  border-radius: var(--radius-small);
+}
+
+.details-message {
+  margin: 40px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.details-error {
+  max-width: 800px;
+  margin: 20px auto 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+@media (max-width: 600px) {
+  .details-page {
+    padding: 20px 15px;
+  }
+
+  .details-card {
+    padding: 18px;
+  }
+}

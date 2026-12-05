@@ -1,0 +1,115 @@
+.applicants-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.applicants-back {
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.applicants-page h1 {
+  margin-bottom: 20px;
+}
+
+.applicants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.applicant-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.applicant-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.applicant-details h3 {
+  color: var(--heading);
+}
+
+.applicant-text {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.applicant-date {
+  color: var(--light-text);
+  font-size: 13px;
+}
+
+.applicant-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.applicant-status select {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status-pending {
+  background-color: var(--warning-light);
+  color: var(--warning-text);
+}
+
+.status-accepted {
+  background-color: var(--success-light);
+  color: var(--success-text);
+}
+
+.status-rejected {
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+}
+
+.applicants-message {
+  margin: 20px 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.applicants-error {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+@media (max-width: 600px) {
+  .applicants-page {
+    padding: 20px 15px;
+  }
+
+  .applicant-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .applicant-status {
+    flex-direction: row;
+  }
+}

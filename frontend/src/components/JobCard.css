@@ -1,0 +1,74 @@
+.job-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: calc((100% - 40px) / 3);
+  padding: 20px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+}
+
+.job-card-title {
+  color: var(--heading);
+}
+
+.job-card-company {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.job-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+}
+
+.job-card-type {
+  padding: 3px 10px;
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.job-card-salary {
+  color: var(--muted);
+}
+
+.job-card-date {
+  color: var(--light-text);
+  font-size: 13px;
+}
+
+.job-card-button {
+  margin-top: auto;
+  padding: 10px;
+  background-color: var(--primary);
+  color: white;
+  text-align: center;
+  border-radius: var(--radius-small);
+}
+
+.job-card-button:hover {
+  background-color: var(--primary-dark);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .job-card {
+    width: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .job-card {
+    width: 100%;
+  }
+}

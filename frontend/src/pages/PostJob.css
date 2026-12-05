@@ -1,0 +1,68 @@
+.postjob-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.postjob-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.postjob-form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--heading);
+}
+
+.postjob-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.postjob-form input,
+.postjob-form select,
+.postjob-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.postjob-form button {
+  padding: 12px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-small);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.postjob-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.postjob-error {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+@media (max-width: 600px) {
+  .postjob-page {
+    padding: 25px 15px;
+  }
+
+  .postjob-form {
+    padding: 20px;
+  }
+}

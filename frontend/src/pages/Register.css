@@ -1,0 +1,72 @@
+.register-page {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.register-form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--heading);
+}
+
+.register-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.register-form input,
+.register-form select {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.register-form button {
+  padding: 12px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-small);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.register-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.register-error {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+.register-link {
+  margin-top: 15px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .register-page {
+    padding: 25px 15px;
+  }
+
+  .register-form {
+    padding: 20px;
+  }
+}

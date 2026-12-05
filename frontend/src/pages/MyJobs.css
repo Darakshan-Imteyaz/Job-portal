@@ -1,0 +1,126 @@
+.myjobs-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.myjobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.myjobs-post-button {
+  padding: 10px 16px;
+  background-color: var(--primary);
+  color: white;
+  border-radius: var(--radius-small);
+}
+
+.myjobs-post-button:hover {
+  background-color: var(--primary-dark);
+  color: white;
+}
+
+.myjobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.myjobs-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.myjobs-card h3 {
+  color: var(--heading);
+}
+
+.myjobs-info {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.myjobs-date {
+  margin-top: 5px;
+  color: var(--light-text);
+  font-size: 13px;
+}
+
+.myjobs-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-applicants,
+.btn-edit,
+.btn-delete {
+  padding: 8px 14px;
+  border: none;
+  border-radius: var(--radius-small);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-applicants {
+  background-color: var(--primary);
+}
+
+.btn-edit {
+  background-color: var(--warning);
+}
+
+.btn-delete {
+  background-color: var(--danger);
+}
+
+.btn-applicants:hover,
+.btn-edit:hover,
+.btn-delete:hover {
+  color: white;
+  opacity: 0.85;
+}
+
+.myjobs-message {
+  margin: 20px 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.myjobs-error {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: var(--danger-light);
+  color: var(--danger-text);
+  border-radius: var(--radius-small);
+}
+
+@media (max-width: 600px) {
+  .myjobs-page {
+    padding: 20px 15px;
+  }
+
+  .myjobs-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .myjobs-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .myjobs-buttons {
+    flex-wrap: wrap;
+  }
+}

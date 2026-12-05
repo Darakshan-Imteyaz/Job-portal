@@ -1,0 +1,36 @@
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 25px;
+  background-color: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.filter-bar input,
+.filter-bar select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.filter-bar button {
+  padding: 10px 20px;
+  background-color: var(--gray);
+  color: white;
+  border: none;
+  border-radius: var(--radius-small);
+  cursor: pointer;
+}
+
+.filter-bar button:hover {
+  background-color: var(--gray-dark);
+}
+
+@media (max-width: 600px) {
+  .filter-bar {
+    flex-direction: column;
+  }
+}
